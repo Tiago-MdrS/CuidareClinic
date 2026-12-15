@@ -1,0 +1,102 @@
+
+.agendamento {
+  background: #F8F3EF;
+}
+
+.agendamento-card {
+  width: 100%;
+  max-width: 650px;
+  margin: 0 auto;
+  padding: 40px;
+  background: #FFFFFF;
+  border: 1px solid #DDCABB;
+  box-shadow: 0 12px 35px rgba(78, 36, 19, 0.06);
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.form-group label {
+  color: #4E2413;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.form-group select,
+.form-group input {
+  width: 100%;
+  min-height: 52px;
+  padding: 0 15px;
+  border: 1px solid #DDCABB;
+  background: #FFFFFF;
+  color: #4E2413;
+  outline: none;
+  font-size: 14px;
+  border-radius: 4px;
+}
+
+.form-group select:focus,
+.form-group input:focus {
+  border-color: #71352F;
+}
+
+.horarios-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.horario-button {
+  padding: 14px;
+  background: #F8F3EF;
+  border: 1px solid #DDCABB;
+  color: #71352F;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: 0.2s;
+}
+
+.horario-button:hover,
+.horario-button.selected {
+  background: #71352F;
+  color: #FFFFFF;
+  border-color: #71352F;
+}
+
+.agendamento-submit {
+  width: 100%;
+  padding: 17px;
+  background: #71352F;
+  border: none;
+  color: #FFFFFF;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.agendamento-submit:hover {
+  background: #4E2413;
+}
+
+.agendamento-notice {
+  margin-top: 20px;
+  color: #796B61;
+  font-size: 11px;
+  line-height: 1.7;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .agendamento-card {
+    padding: 25px 18px;
+  }
+
+  .horarios-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
